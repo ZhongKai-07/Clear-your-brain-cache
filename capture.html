@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body {
+    margin: 0; height: 100%; background: transparent; overflow: hidden;
+    font-family: "Segoe UI", system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+  }
+  body { display: flex; align-items: center; justify-content: center; }
+  .pill {
+    width: calc(100% - 28px); margin: 14px;
+    display: flex; align-items: center; gap: 12px;
+    background: rgba(252, 250, 245, 0.99);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    box-shadow: 0 14px 44px rgba(0, 0, 0, 0.24);
+    padding: 15px 18px;
+    -webkit-app-region: drag;
+  }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #e07a5f; flex: none; }
+  input {
+    -webkit-app-region: no-drag;
+    flex: 1; border: none; outline: none; background: transparent;
+    font-size: 18px; color: #2b2b2b;
+  }
+  input::placeholder { color: #b0a89c; }
+  .hint { -webkit-app-region: no-drag; font-size: 12px; color: #b8b0a4; white-space: nowrap; }
+</style>
+</head>
+<body>
+  <div class="pill">
+    <span class="dot"></span>
+    <input id="box" type="text" placeholder="倒进来…一行字,回车放下" autocomplete="off" />
+    <span class="hint">Enter 收下 · Esc 关</span>
+  </div>
+  <script src="capture.js"></script>
+</body>
+</html>

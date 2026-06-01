@@ -1,0 +1,11 @@
+node_modules/
+*.log
+
+# 本地数据(用户的待办,别上传)
+clearcache-data.json
+
+# 打包产物
+dist/
+
+# Windows 快捷方式(里面是本机绝对路径,换机器无用)
+*.lnk

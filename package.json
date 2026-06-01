@@ -1,0 +1,50 @@
+{
+  "name": "clearcache",
+  "version": "0.1.0",
+  "description": "清缓存 — 工作时接住杂念、每天只盯 3 件的桌面小工具",
+  "main": "main.js",
+  "author": "ZhongKai-07",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.zhongkai.clearcache",
+    "productName": "ClearCache",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "store.js",
+      "capture.html",
+      "capture.js",
+      "today.html",
+      "today.js",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.productivity"
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "Utility"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^26.8.1"
+  }
+}
